@@ -1,0 +1,14 @@
+{
+  "name": "baseline_local_dedup_384d",
+  "arch": "384d_mlp",
+  "checkpoint_path": "models/candidates/baseline_local_dedup_384d.pt",
+  "best_epoch": 20,
+  "best_val_loss": 0.166499,
+  "val_auc": 0.973731,
+  "val_eer": 0.060508,
+  "val_brier_uncal": 0.049964,
+  "val_brier_cal": 0.049964,
+  "temperature": 1.0,
+  "weight_decay": 0.0,
+  "parameter_count": 49409
+}

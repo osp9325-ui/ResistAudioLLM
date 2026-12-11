@@ -1,0 +1,72 @@
+[
+  {
+    "name": "baseline_local_dedup_384d",
+    "arch": "384d_mlp",
+    "checkpoint_path": "models/candidates/baseline_local_dedup_384d.pt",
+    "best_epoch": 20,
+    "best_val_loss": 0.166499,
+    "val_auc": 0.973731,
+    "val_eer": 0.060508,
+    "val_brier_uncal": 0.049964,
+    "val_brier_cal": 0.049964,
+    "temperature": 1.0,
+    "weight_decay": 0.0,
+    "parameter_count": 49409
+  },
+  {
+    "name": "baseline_external_clean_384d",
+    "arch": "384d_mlp",
+    "checkpoint_path": "models/candidates/baseline_external_clean_384d.pt",
+    "best_epoch": 47,
+    "best_val_loss": 0.465671,
+    "val_auc": 0.851474,
+    "val_eer": 0.243169,
+    "val_brier_uncal": 0.155173,
+    "val_brier_cal": 0.154646,
+    "temperature": 0.8,
+    "weight_decay": 0.0001,
+    "parameter_count": 49409
+  },
+  {
+    "name": "robust_aug_384d",
+    "arch": "384d_mlp",
+    "checkpoint_path": "models/candidates/robust_aug_384d.pt",
+    "best_epoch": 14,
+    "best_val_loss": 0.571569,
+    "val_auc": 0.79507,
+    "val_eer": 0.286745,
+    "val_brier_uncal": 0.193149,
+    "val_brier_cal": 0.17898,
+    "temperature": 0.5,
+    "weight_decay": 0.0005,
+    "parameter_count": 49409
+  },
+  {
+    "name": "robust_enriched_ext_560d",
+    "arch": "enriched_560d_mlp",
+    "checkpoint_path": "models/candidates/robust_enriched_ext_560d.pt",
+    "best_epoch": 13,
+    "best_val_loss": 0.252658,
+    "val_auc": 0.96784,
+    "val_eer": 0.087432,
+    "val_brier_uncal": 0.075165,
+    "val_brier_cal": 0.07299,
+    "temperature": 1.35,
+    "weight_decay": 0.001,
+    "parameter_count": 120641
+  },
+  {
+    "name": "robust_enriched_comb_560d",
+    "arch": "enriched_560d_mlp",
+    "checkpoint_path": "models/candidates/robust_enriched_comb_560d.pt",
+    "best_epoch": 11,
+    "best_val_loss": 0.286639,
+    "val_auc": 0.964642,
+    "val_eer": 0.104764,
+    "val_brier_uncal": 0.077972,
+    "val_brier_cal": 0.076071,
+    "temperature": 1.55,
+    "weight_decay": 0.001,
+    "parameter_count": 120641
+  }
+]

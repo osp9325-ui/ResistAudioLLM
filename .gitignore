@@ -216,3 +216,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local datasets & macOS metadata
+data/
+.DS_Store
+**/.DS_Store

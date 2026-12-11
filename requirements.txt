@@ -3,3 +3,8 @@ soundfile
 numpy
 scipy
 streamlit
+torch
+matplotlib
+scikit-learn
+datasets
+plotly

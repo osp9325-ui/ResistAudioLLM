@@ -1,0 +1,14 @@
+{
+  "name": "robust_enriched_ext_560d",
+  "arch": "enriched_560d_mlp",
+  "checkpoint_path": "models/candidates/robust_enriched_ext_560d.pt",
+  "best_epoch": 13,
+  "best_val_loss": 0.252658,
+  "val_auc": 0.96784,
+  "val_eer": 0.087432,
+  "val_brier_uncal": 0.075165,
+  "val_brier_cal": 0.07299,
+  "temperature": 1.35,
+  "weight_decay": 0.001,
+  "parameter_count": 120641
+}

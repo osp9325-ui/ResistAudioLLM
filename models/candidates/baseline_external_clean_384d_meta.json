@@ -1,0 +1,14 @@
+{
+  "name": "baseline_external_clean_384d",
+  "arch": "384d_mlp",
+  "checkpoint_path": "models/candidates/baseline_external_clean_384d.pt",
+  "best_epoch": 47,
+  "best_val_loss": 0.465671,
+  "val_auc": 0.851474,
+  "val_eer": 0.243169,
+  "val_brier_uncal": 0.155173,
+  "val_brier_cal": 0.154646,
+  "temperature": 0.8,
+  "weight_decay": 0.0001,
+  "parameter_count": 49409
+}

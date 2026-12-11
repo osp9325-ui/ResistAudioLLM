@@ -1,0 +1,14 @@
+{
+  "name": "robust_aug_384d",
+  "arch": "384d_mlp",
+  "checkpoint_path": "models/candidates/robust_aug_384d.pt",
+  "best_epoch": 14,
+  "best_val_loss": 0.571569,
+  "val_auc": 0.79507,
+  "val_eer": 0.286745,
+  "val_brier_uncal": 0.193149,
+  "val_brier_cal": 0.17898,
+  "temperature": 0.5,
+  "weight_decay": 0.0005,
+  "parameter_count": 49409
+}

@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "evaluated_at_utc": "2026-12-11T14:12:10.905718+00:00",
+  "evaluation_source": "local",
+  "dataset": "local data/test/{real,fake} (derived from garystafford/deepfake-audio-detection)",
+  "split": "20% test folder (374 clips: 187 real, 187 fake)",
+  "sample_counts": {
+    "total": 374,
+    "real_bonafide": 187,
+    "fake_synthetic": 187
+  },
+  "overlap_audit": {
+    "checked": true,
+    "real_test_unique_hashes": 187,
+    "real_overlap_with_data_real": 187,
+    "fake_test_unique_hashes": 181,
+    "fake_overlap_with_data_fake": 181
+  },
+  "leakage_warning": "All unique audio hashes in data/test/{real,fake} also appear in data/{real,fake}. Because training provenance of pre-existing checkpoints cannot be independently verified from weights alone, treat these scores as local test-split benchmark metrics pending a strict non-overlapping/cross-corpus split in Phase 2.",
+  "deployed_checkpoint": {
+    "checkpoint_path": "models/deepfake_classifier_clean.pt",
+    "checkpoint_sha256": "9726dfbdf9551932f138a3aa71dd98e822cfcd0e2f2373e5a62f1746ffbe0e80",
+    "checkpoint_size_bytes": 200401,
+    "checkpoint_mtime_utc": "2026-09-23T16:46:54.980820+00:00",
+    "parameter_count": 49409,
+    "threshold": 0.5,
+    "metrics": {
+      "accuracy": 0.970588,
+      "precision": 0.94898,
+      "recall": 0.994652,
+      "f1_score": 0.971279,
+      "roc_auc": 0.997769,
+      "eer": 0.026738,
+      "eer_threshold": 0.622277,
+      "confusion_matrix": [
+        [
+          177,
+          10
+        ],
+        [
+          1,
+          186
+        ]
+      ]
+    },
+    "latency_ms": {
+      "avg_dsp_per_clip_ms": 6.991,
+      "avg_mlp_single_clip_ms": 0.012,
+      "avg_total_per_clip_ms": 7.003,
+      "batch_mlp_total_ms": 1.215
+    },
+    "score_summary": {
+      "real_mean_prob": 0.072331,
+      "fake_mean_prob": 0.950345
+    }
+  },
+  "alternative_checkpoints": {
+    "deepfake_classifier_eval.pt": {
+      "checkpoint_path": "models/deepfake_classifier_eval.pt",
+      "checkpoint_sha256": "252ec017af4fff837be61772f2d1454636634a92ac083e5ce67bdc53fec12eb2",
+      "checkpoint_size_bytes": 200391,
+      "checkpoint_mtime_utc": "2026-09-23T16:53:15.971593+00:00",
+      "parameter_count": 49409,
+      "threshold": 0.5,
+      "metrics": {
+        "accuracy": 0.970588,
+        "precision": 0.963158,
+        "recall": 0.97861,
+        "f1_score": 0.970822,
+        "roc_auc": 0.99368,
+        "eer": 0.029412,
+        "eer_threshold": 0.541137,
+        "confusion_matrix": [
+          [
+            180,
+            7
+          ],
+          [
+            4,
+            183
+          ]
+        ]
+      },
+      "latency_ms": {
+        "avg_dsp_per_clip_ms": 6.991,
+        "avg_mlp_single_clip_ms": 0.011,
+        "avg_total_per_clip_ms": 7.002,
+        "batch_mlp_total_ms": 0.117
+      },
+      "score_summary": {
+        "real_mean_prob": 0.067773,
+        "fake_mean_prob": 0.938501
+      }
+    }
+  }
+}
