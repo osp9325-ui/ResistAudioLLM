@@ -1,7 +1,11 @@
 [theme]
 base = "dark"
-primaryColor = "#14B8A6"
-backgroundColor = "#0B0F14"
-secondaryBackgroundColor = "#111827"
-textColor = "#E5E7EB"
+backgroundColor = "#000000"
+secondaryBackgroundColor = "#101820"
+primaryColor = "#7394AC"
+textColor = "#F0F5F7"
 font = "sans serif"
+
+# Match the app's own 50 MB audio limit (utils/helpers.py: MAX_AUDIO_BYTES).
+[server]
+maxUploadSize = 50
