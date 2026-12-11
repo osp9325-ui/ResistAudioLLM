@@ -226,3 +226,8 @@ data/
 data/
 .DS_Store
 **/.DS_Store
+
+# Local datasets & macOS metadata
+data/
+.DS_Store
+**/.DS_Store
